@@ -1,0 +1,13 @@
+# 2024 数学建模 C 题 运行环境依赖（Python 3.9+）
+# 安装：pip install -r requirements.txt
+
+pandas
+numpy
+scipy
+pulp
+openpyxl
+xlsxwriter
+matplotlib
+seaborn
+scikit-learn
+joblib
